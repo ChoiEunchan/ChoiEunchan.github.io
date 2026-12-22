@@ -1,0 +1,32 @@
+.app {
+  height: 100dvh;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  background: center/100% 100% no-repeat url('/assets/images/sky.webp');
+}
+.app header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 12px 0 6px;
+  min-height: 0;
+  flex-direction: column;
+  gap: 7px;
+}
+@media (max-width: 760px) {
+  .app header {
+    padding: 6px;
+    gap: 4px;
+  }
+}
+@media (max-aspect-ratio: 4/5) {
+  .app {
+    background-size: auto 100%;
+  }
+}
+@media (max-height: 540px) {
+  .app header {
+    padding: 3px;
+  }
+}

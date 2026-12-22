@@ -1,0 +1,38 @@
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 7px 0;
+  min-height: 0;
+}
+.controller {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #accfff47;
+  border-radius: 40px;
+  background: #04142bcc;
+  padding: 5px;
+  gap: 9px;
+  font: 600 14px Arial;
+}
+.controller button {
+  font: 22px Arial;
+  padding: 5px 10px;
+}
+.controller small {
+  color: #9fbddd;
+}
+@media (max-height: 540px) {
+  .footer {
+    padding: 3px;
+  }
+  .controller {
+    padding: 2px;
+  }
+  .controller button {
+    font-size: 16px;
+    padding: 3px;
+  }
+}

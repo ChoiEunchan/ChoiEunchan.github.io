@@ -1,0 +1,60 @@
+.profile a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #accfff47;
+  border-radius: 40px;
+  background: #04142bcc;
+  padding: 13px 20px;
+  gap: 10px;
+  color: white;
+  text-decoration: none;
+  width: fit-content;
+  font-size: clamp(16px, 1.45vw, 28px);
+}
+.profile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10vw;
+}
+.profile strong {
+  color: var(--accent);
+  font-size: clamp(19px, 1.75vw, 33px);
+}
+.profile h1 {
+  font-size: min(8.7vw, 16vh);
+  margin: 0.1em 0;
+  letter-spacing: -0.06em;
+}
+.profile p {
+  font-size: min(3.1vw, 5.8vh);
+  line-height: 1.42;
+  letter-spacing: -0.055em;
+  margin: 0.45em 0 1.2em;
+}
+.profile a:hover {
+  background: #1253a1;
+}
+@media (max-aspect-ratio: 4/5) {
+  .profile {
+    flex-direction: column-reverse;
+    gap: 3vh;
+    text-align: center;
+  }
+  .profile h1 {
+    font-size: 7dvh;
+  }
+  .profile p {
+    font-size: min(7vw, 3.6dvh);
+    margin-bottom: 0.7em;
+  }
+  .profile a {
+    margin: auto;
+  }
+}
+@media (max-height: 540px) {
+  .profile a {
+    padding: 6px 10px;
+  }
+}

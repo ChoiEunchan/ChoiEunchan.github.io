@@ -1,0 +1,24 @@
+{
+  "id": "daesin",
+  "name": "Daesin-Tayo",
+  "pages": [
+    {
+      "id": "daesin-1",
+      "title": "Daesin-Tayo",
+      "subtitle": "자율주행 IoT RC카 관제 대시보드",
+      "features": [
+        "카메라 및 센서 기반 자율주행 IoT RC카",
+        "실시간 주행기록 확인 및 주행 화면 스트리밍",
+        "주행기록 기반 LLM 주행 분석"
+      ],
+      "team": "풀스택 · 통신 1 | HW 제어 1 (총 2명)",
+      "role": "풀스택 · 통신",
+      "roles": [
+        "주행기록 관제 대시보드 구현",
+        "웹 사용자·RC카 정보 기반 장치 연동",
+        "주행 기록 기반 LLM 분석"
+      ]
+    }
+  ],
+  "skills" : ["Java", "Spring Boot", "Python", "Vue.js", "MySQL", "AWS EC2", "Nginx", "Git"]
+}

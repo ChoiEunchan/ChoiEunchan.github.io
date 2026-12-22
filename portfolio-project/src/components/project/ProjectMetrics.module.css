@@ -1,0 +1,26 @@
+.metrics {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 1.4em;
+  text-align: center;
+}
+.metrics div {
+  background: #eff6ff;
+  border-radius: 12px;
+  padding: 0.9em;
+  flex: 1;
+  position: relative;
+  white-space: pre-line;
+}
+.metrics b {
+  display: block;
+  color: #075bba;
+  font-size: 2.3em;
+}
+@media (max-width: 760px) {
+  .metrics {
+    flex-direction: column;
+  }
+}

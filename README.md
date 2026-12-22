@@ -1,1 +1,1 @@
-# This is my portfolio website repository.
+# 최은찬 포트폴리오

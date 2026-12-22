@@ -1,0 +1,23 @@
+{
+  "id": "sai",
+  "name": "사이42",
+  "pages": [
+    {
+      "id": "sai-1",
+      "title": "사이42",
+      "subtitle": "AI 기반 자연어 탐색 및 기업 맞춤형 공공과제 추천 서비스",
+      "features": [
+        "기업 프로필 자동화 구축",
+        "AI기반 기업 프로필 기반 공고 추천",
+        "자연어 대화를 통한 공고 관련 정보 습득"
+      ],
+      "team": "FE 2 | BE 3 | AI · Infra 1 (총 6명)",
+      "role": "BE",
+      "roles": [
+        "추천 로직 설계 및 구현",
+        "ERD 설계 주도"
+      ]
+    }
+  ],
+  "skills" : ["Java", "Spring Boot", "AWS EC2", "AWS S3", "AWS RDS", "Git", "Jira", "Notion"]
+}

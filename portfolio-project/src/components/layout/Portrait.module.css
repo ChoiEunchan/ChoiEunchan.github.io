@@ -1,0 +1,22 @@
+.profile,
+.career {
+  width: min(24vw, 37vh);
+  height: auto;
+  border: 5px solid #ffffff70;
+  border-radius: 9% / 7%;
+  box-shadow: 0 20px 70px #00133380;
+  transform-origin: top left;
+  position: relative;
+  z-index: 1;
+}
+@media (max-aspect-ratio: 4/5) {
+  .profile {
+    width: min(43vw, 25dvh);
+  }
+}
+@media (max-width: 560px) {
+  .career {
+    width: min(29vw, 15dvh);
+    justify-self: start;
+  }
+}

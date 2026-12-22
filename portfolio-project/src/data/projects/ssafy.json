@@ -1,0 +1,24 @@
+{
+  "id": "ssafy",
+  "name": "SSAFY",
+  "pages": [
+    {
+      "id": "ssafy-2",
+      "title": "S.S.A.F.Y : Smart Solution All For You",
+      "subtitle": "UMI 파이프라인 기반 코드리스 로봇 팔 학습 및 구동 플랫폼",
+      "noteText": "* UMI : 카메라 영상 및 IMU 센서 데이터를 활용한 로봇 정책 학습 파이프라인",
+      "features": [
+        "UMI 파이프라인 기반 로봇 팔 학습",
+        "웹을 통한 로봇 팔 학습 요청 및 동작 실행"
+      ],
+      "team": "FE · AI 1 | BE · Infra 1 | AI 1 | MW 1 | HW 1 (총 5명)",
+      "role": "BE · Infra",
+      "roles": [
+        "학습 요청 제어",
+        "수집 데이터 업로드 파이프라인",
+        "모델 동기화 및 연결 복구"
+      ]
+    }
+  ],
+  "skills" : ["Java", "Spring Boot", "FastAPI", "PostgreSQL", "Redis", "Docker", "AWS EC2", "AWS S3", "Nginx", "Git", "GitLab CI/CD", "Jira", "Notion"]
+}

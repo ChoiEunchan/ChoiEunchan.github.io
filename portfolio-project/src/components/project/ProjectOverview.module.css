@@ -1,0 +1,54 @@
+.intro {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 3vw;
+  align-items: center;
+}
+.summary {
+  margin: 0 0 0.8em;
+  font-size: 1.1em;
+  font-weight: 700;
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+.detail {
+  color: #48617c;
+  font-size: 0.84em;
+  margin: -0.5em 0 1em;
+}
+.intro ul:last-child {
+  margin-bottom: 0;
+}
+.intro img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 32vh;
+  object-fit: contain;
+}
+@media (max-width: 760px) {
+  .intro {
+    grid-template-columns: 1fr;
+    grid-auto-flow: row;
+    gap: 0.75em;
+  }
+}
+
+.github {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  width: fit-content;
+  margin: 1em auto 0;
+  padding: 0.5em 1em;
+  border-radius: 24px;
+  background: #162e4a;
+  color: white;
+  font-size: 0.9em;
+  font-weight: 600;
+  text-decoration: none;
+}
+.github:hover,
+.github:focus-visible {
+  background: var(--heading);
+}

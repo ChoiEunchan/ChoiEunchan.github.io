@@ -1,0 +1,21 @@
+.stage {
+  position: relative;
+  min-height: 0;
+  overflow: clip;
+}
+.frame {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: safe center;
+  justify-content: center;
+  min-height: 0;
+  overflow: auto;
+  touch-action: pan-y pinch-zoom;
+  overscroll-behavior: contain;
+}
+
+.frame[inert],
+.frame[inert] + .frame {
+  overflow-x: hidden;
+}

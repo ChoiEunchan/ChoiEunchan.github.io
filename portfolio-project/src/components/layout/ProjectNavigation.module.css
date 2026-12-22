@@ -1,0 +1,39 @@
+.projects {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 40px;
+  background: #001535cc;
+  padding: 5px;
+  gap: 3px;
+}
+.projects button {
+  font-size: 17px;
+  padding: 8px 17px;
+}
+.projects button[aria-current='true'] {
+  background: #d7ecff;
+  color: #044993;
+}
+@media (max-width: 760px) {
+  .projects {
+    flex-wrap: wrap;
+    justify-content: center;
+    border-radius: var(--radius-card);
+    padding: 3px;
+  }
+  .projects button {
+    font-size: 14px;
+    padding: 6px 8px;
+  }
+}
+@media (max-height: 540px) {
+  .projects {
+    padding: 2px;
+  }
+  .projects button {
+    padding: 6px;
+    font-size: 14px;
+  }
+}

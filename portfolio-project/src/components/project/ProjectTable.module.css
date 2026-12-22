@@ -1,0 +1,24 @@
+.table {
+  border-collapse: collapse;
+  text-align: left;
+}
+.table th {
+  padding: 0.7em;
+  border-bottom: 1px solid #dce7f4;
+  background: #eff6ff;
+  color: #085ca9;
+}
+.table td {
+  padding: 0.7em;
+  border-bottom: 1px solid #dce7f4;
+}
+@media (max-width: 760px) {
+  .table th {
+    padding: 0.35em;
+    font-size: 13px;
+  }
+  .table td {
+    padding: 0.35em;
+    font-size: 13px;
+  }
+}

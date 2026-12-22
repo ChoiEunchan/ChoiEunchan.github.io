@@ -1,0 +1,25 @@
+{
+  "id": "curtain",
+  "name": "CurtainCallRoad",
+  "pages": [
+    {
+      "id": "curtain-1",
+      "title": "Curtain Call Road",
+      "subtitle": "공연장 주변 여행 경로 추천 서비스",
+      "features": [
+        "공연장 주변 여행 경로 추천",
+        "소셜 로그인 및 마이페이지 연동",
+        "OCR 공연 정보 추출"
+      ],
+      "team": "FE · BE 2 | FE · BE · Infra 1 (총 3명)",
+      "role": "FE · BE · Infra",
+      "roles": [
+        "OAuth 로그인 인증과 사용자 정보 연동",
+        "OCR 공연 정보 추출",
+        "AWS EC2, Docker 기반 서비스 배포"
+      ]
+    }
+  ],
+  "skills" : ["Java", "Python", "Spring Boot", "FastAPI", "Vue.js", "PostgreSQL", "Redis", "Docker", "AWS EC2", "Nginx", "Git", "Notion"],
+  "GitHub URL" : "https://github.com/Behind-Scene/CurtainCall_Road"
+}

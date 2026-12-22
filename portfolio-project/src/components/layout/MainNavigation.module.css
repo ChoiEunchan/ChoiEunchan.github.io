@@ -1,0 +1,23 @@
+.navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #accfff47;
+  border-radius: 40px;
+  background: #04142bcc;
+  padding: 5px;
+  gap: 3px;
+}
+@media (max-width: 760px) {
+  .navigation {
+    flex-wrap: wrap;
+    justify-content: center;
+    border-radius: var(--radius-card);
+    padding: 3px;
+  }
+}
+@media (max-height: 540px) {
+  .navigation {
+    padding: 2px;
+  }
+}

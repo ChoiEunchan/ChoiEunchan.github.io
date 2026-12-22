@@ -1,0 +1,42 @@
+.steps {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 1.4em;
+  text-align: center;
+}
+.steps li {
+  background: #eff6ff;
+  border-radius: 12px;
+  padding: 0.9em;
+  flex: 1;
+  position: relative;
+  white-space: pre-line;
+}
+.steps b {
+  display: block;
+  color: #075bba;
+}
+h3 + .steps {
+  margin-top: 0.5em;
+}
+.steps li:not(:last-child):after {
+  content: '›';
+  position: absolute;
+  top: 50%;
+  right: -0.48em;
+  transform: translateY(-52%);
+  font-size: 1.8em;
+  color: #5391d4;
+}
+@media (max-width: 760px) {
+  .steps {
+    flex-direction: column;
+  }
+  .steps li:not(:last-child):after {
+    top: 100%;
+    right: 50%;
+    transform: translate(50%, -25%) rotate(90deg);
+  }
+}
