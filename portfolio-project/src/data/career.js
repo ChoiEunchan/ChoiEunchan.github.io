@@ -1,7 +1,7 @@
 export const timeline = [
   { period: '2018.03 ~ 2025.08', description: '광운대학교 컴퓨터정보공학부' },
   { period: '2021.01 ~ 2022.02', description: '임기제 부사관(전문하사) 복무' },
-  { period: '2026.01 ~', description: '삼성청년SW · AI아카데미 15기' },
+  { period: '2026.01 ~ 12', description: '삼성청년SW · AI아카데미 15기' },
 ]
 export const awards = [
   {
